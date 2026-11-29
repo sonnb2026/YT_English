@@ -17,7 +17,7 @@
       "author": "@UnrealWorld4Ktravel",
       "authorImage": "https://yt3.ggpht.com/VUOCU9WGhF-TiO4Gnzk7bJ0hv6hDsX8aSoWqkbpngfI5Y-Z1fbWbDI1vtFbDuCAhrtSQ49l4DUs=s48-c-k-c0x00ffffff-no-rj",
       "text": "This is much more than just beautiful scenery.",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-09-23T06:56:40Z",
       "replyCount": 0,
       "replies": []
@@ -36,7 +36,7 @@
           "author": "@LifewaysTravel",
           "authorImage": "https://yt3.ggpht.com/zEIUP7JTSLRYsBapGOvVrkua6GZcFwCG0776Ga6DumAQwotrGGnye9htbuzXX_Ij_6GFPMlH=s48-c-k-c0x00ffffff-no-rj",
           "text": "Actually, the red crabs on Christmas Island are a protected species, so they aren't considered a food source for the residents. 🦀",
-          "likeCount": 0,
+          "likeCount": 1,
           "publishedAt": "2026-11-06T02:17:59Z"
         }
       ]
@@ -46,10 +46,19 @@
       "author": "@BeyondOur",
       "authorImage": "https://yt3.ggpht.com/FI7jt7pBUMyhmPtJLvYx6RjPTxk1XIff-kodeEIqYzCioCJK-fwMHL1IEzboVhfxh8nZMBdyTQ=s48-c-k-c0x00ffffff-no-rj",
       "text": "An amazing place to explore",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-09-17T15:54:17Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyyneJkGLo2LbEv2-J4AaABAg.AarjXUHl7-eAdkSlkn5pVl",
+          "author": "@LifewaysTravel",
+          "authorImage": "https://yt3.ggpht.com/zEIUP7JTSLRYsBapGOvVrkua6GZcFwCG0776Ga6DumAQwotrGGnye9htbuzXX_Ij_6GFPMlH=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Glad you enjoyed exploring Christmas Island with us! 😊",
+          "likeCount": 0,
+          "publishedAt": "2026-11-28T09:38:34Z"
+        }
+      ]
     }
   ]
 }
