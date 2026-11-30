@@ -7,7 +7,7 @@
       "author": "@elwiraklusek7591",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kuuWMKtQ2Xibs5eeor1VgUziQjUaSRXLr7JkeIZgQ=s48-c-k-c0x00ffffff-no-rj",
       "text": "przepiekny film o pieknym kraju",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-11-18T04:55:26Z",
       "replyCount": 0,
       "replies": []
@@ -47,7 +47,7 @@
       "author": "@CiekawiezWandą",
       "authorImage": "https://yt3.ggpht.com/0LTbph-rzX3Fy0HAwKiSQUcw7-ioD9BgLbVEV31KEKwU_N6t_Dhcokm-GH6dTVhIF0s3j-cmFA=s48-c-k-c0x00ffffff-no-rj",
       "text": "mój piękny kraj",
-      "likeCount": 1,
+      "likeCount": 2,
       "publishedAt": "2026-10-26T08:06:41Z",
       "replyCount": 0,
       "replies": []
@@ -57,7 +57,7 @@
       "author": "@MerryLynch",
       "authorImage": "https://yt3.ggpht.com/aC9nH8QTWsClTE0ZN7rZkgFXU-RIjHsIw-KQQ82zvcZ-ZKgj7BzsNvWmSRAi-CLOk-G5bsbQ8uA=s48-c-k-c0x00ffffff-no-rj",
       "text": "A beautiful portrait of Poland.",
-      "likeCount": 2,
+      "likeCount": 3,
       "publishedAt": "2026-10-14T13:53:06Z",
       "replyCount": 0,
       "replies": []
@@ -67,7 +67,7 @@
       "author": "@FatPandalf",
       "authorImage": "https://yt3.ggpht.com/66YJFcIWiKfspF37D82E-K167lHynjtOduyIg84pqqYaHWg7PgCet_59fQvVxKgte9md88fY1A=s48-c-k-c0x00ffffff-no-rj",
       "text": "That is the most beautiful postcard from Poland :) Thank you!",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-10-12T14:44:20Z",
       "replyCount": 0,
       "replies": []
@@ -109,8 +109,17 @@
       "text": "A nice fluff piece, but full of errors that could have been avoided with a touch research.",
       "likeCount": 3,
       "publishedAt": "2026-09-28T01:53:59Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugx72Dcx49l1voC8CFt4AaABAg.AbHZ6b0XGc0Ado39Inqxli",
+          "author": "@mariarigsby1057",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lqJ5jXtry0hc_BfxTzOBOXafXDXs5O2FqE-6A74OE=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Like what? Give us an example, please.",
+          "likeCount": 0,
+          "publishedAt": "2026-11-29T19:11:42Z"
+        }
+      ]
     }
   ]
 }
