@@ -5,12 +5,29 @@
     {
       "id": "UgwipufacvORXojDdDB4AaABAg",
       "author": "@philipkalenga7060",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nFJ7QN5IKJ-LMZ4177TGB0Q-seuaOUihvmv6Y7WXmQ7Q=s48-c-k-c0x00ffffff-no-rj",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mjndc12dQhkf-pQcKPHpXkPMeqfiyB9Pzo_wD2lcBW3zw=s48-c-k-c0x00ffffff-no-rj",
       "text": "Watching from Kenya",
       "likeCount": 0,
       "publishedAt": "2026-11-28T22:22:07Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 2,
+      "replies": [
+        {
+          "id": "UgwipufacvORXojDdDB4AaABAg.Adlp98CZwhIAdrsRHIBBvI",
+          "author": "@philipkalenga7060",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mjndc12dQhkf-pQcKPHpXkPMeqfiyB9Pzo_wD2lcBW3zw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "@Earthcueno! But would love to",
+          "likeCount": 0,
+          "publishedAt": "2026-12-01T06:46:15Z"
+        },
+        {
+          "id": "UgwipufacvORXojDdDB4AaABAg.Adlp98CZwhIAdrOs1vPPkI",
+          "author": "@Earthcue",
+          "authorImage": "https://yt3.ggpht.com/iQz_3dWSTJp44j0m4mCXBNiaYUbd6OG3TbJ2ShLfVxB9Cn7GAzNOxVX5kHYk_aECUy4uZxMkaQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "A big hello to Kenya! Have you ever visited Botswana, or would you love to explore it someday?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-01T02:19:10Z"
+        }
+      ]
     }
   ]
 }
