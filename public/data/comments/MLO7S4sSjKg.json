@@ -19,8 +19,17 @@
       "text": "I had no idea this country was so beautiful!",
       "likeCount": 1,
       "publishedAt": "2026-12-01T07:46:21Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugy1zotI5kd-DUCHPcl4AaABAg.AdrzJNpN9hsAdsq6XuWfo_",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thanks a lot for the appreciation, we hope you jave a good time watching this documentary!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-01T15:45:11Z"
+        }
+      ]
     },
     {
       "id": "UgzmLBmbRech-QoPiMJ4AaABAg",
@@ -46,10 +55,19 @@
       "author": "@palesamorare",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_ntGx1bbDOI1R7Z3i3Y8ZPggSnlzYyEZeNfCfMFWHYhTLD-7TzXhrwUGRICT2ubH8-hrw=s48-c-k-c0x00ffffff-no-rj",
       "text": "I’m in Johannesburg, 17:38, I’ve just had berry trifle second serving🤭",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-11-29T15:37:24Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwVUMNkidfpKtgt-I54AaABAg.AdnfcmvDbZqAdsnE9I2fFZ",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "The second serving is always the best one 😄 Berry trifle and Uganda on a Johannesburg afternoon sounds just right. Thanks for watching!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-01T15:20:01Z"
+        }
+      ]
     },
     {
       "id": "UgyZbwhGLw_jhoqf7hZ4AaABAg",

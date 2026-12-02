@@ -9,8 +9,17 @@
       "text": "Hows DRC, Dominica",
       "likeCount": 0,
       "publishedAt": "2026-11-20T18:48:23Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyCc-oYA_NWEeKXxqt4AaABAg.AdRqKiPnwJcAduka7BHeVN",
+          "author": "@UnseenPlanett",
+          "authorImage": "https://yt3.ggpht.com/_Z9d6YDHjpUFJYxqyNAntelI7UzgkJx0fdICRtJ_tpb_UNvavVPr6EJGeW3_fqRHBARe6ARMIQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you for asking! We hope our videos help people understand life there.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T09:35:25Z"
+        }
+      ]
     },
     {
       "id": "UgwL9ZGkMZ7eEhJsXmt4AaABAg",
@@ -19,8 +28,17 @@
       "text": "Wrong heading. Please correct.",
       "likeCount": 0,
       "publishedAt": "2026-11-20T18:34:27Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwL9ZGkMZ7eEhJsXmt4AaABAg.AdRojaJqby8AdukbrWO0cM",
+          "author": "@UnseenPlanett",
+          "authorImage": "https://yt3.ggpht.com/_Z9d6YDHjpUFJYxqyNAntelI7UzgkJx0fdICRtJ_tpb_UNvavVPr6EJGeW3_fqRHBARe6ARMIQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thanks for telling us! We will check the title and fix it if needed.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T09:35:39Z"
+        }
+      ]
     },
     {
       "id": "UgyJhq78PTEFq8wG_h94AaABAg",
@@ -29,8 +47,17 @@
       "text": "Looks like yall got yall video's mixed up",
       "likeCount": 1,
       "publishedAt": "2026-11-20T13:25:02Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyJhq78PTEFq8wG_h94AaABAg.AdRGKQgcas_AdukcO7fYtM",
+          "author": "@UnseenPlanett",
+          "authorImage": "https://yt3.ggpht.com/_Z9d6YDHjpUFJYxqyNAntelI7UzgkJx0fdICRtJ_tpb_UNvavVPr6EJGeW3_fqRHBARe6ARMIQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thanks for telling us! We will check the videos and fix it if needed.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T09:35:43Z"
+        }
+      ]
     }
   ]
 }

@@ -19,8 +19,24 @@
       "text": "I love Phnom Penh.",
       "likeCount": 2,
       "publishedAt": "2026-11-23T02:15:14Z",
-      "replyCount": 2,
+      "replyCount": 4,
       "replies": [
+        {
+          "id": "UgwJeMSQ0emThKqQn1F4AaABAg.AdXn3E2DpxkAdukW8i8lbn",
+          "author": "@UnseenPlanett",
+          "authorImage": "https://yt3.ggpht.com/_Z9d6YDHjpUFJYxqyNAntelI7UzgkJx0fdICRtJ_tpb_UNvavVPr6EJGeW3_fqRHBARe6ARMIQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you for asking! We love the people, the food, and the street life, and we hope our videos show all three.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T09:34:44Z"
+        },
+        {
+          "id": "UgwJeMSQ0emThKqQn1F4AaABAg.AdXn3E2DpxkAdukVcNTh-l",
+          "author": "@UnseenPlanett",
+          "authorImage": "https://yt3.ggpht.com/_Z9d6YDHjpUFJYxqyNAntelI7UzgkJx0fdICRtJ_tpb_UNvavVPr6EJGeW3_fqRHBARe6ARMIQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you for watching and sharing your thoughts!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T09:34:40Z"
+        },
         {
           "id": "UgwJeMSQ0emThKqQn1F4AaABAg.AdXn3E2DpxkAdaImnNnDBb",
           "author": "@TravelToFacts",

@@ -1,9 +1,9 @@
 {
   "list": "EnglishTravel",
-  "lastUpdated": "2026-12-01T11:25:35.509Z",
+  "lastUpdated": "2026-12-02T18:00:11.770Z",
   "channelCount": 29,
-  "videoCount": 1143,
-  "quotaUnitsUsed": 993,
+  "videoCount": 1153,
+  "quotaUnitsUsed": 1187,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -11,7 +11,7 @@
     "fallbackMaxHours": 48,
     "maxSnapshots": 10
   },
-  "liveCount": 2,
+  "liveCount": 1,
   "allKeysExhausted": false,
   "errors": [
     {

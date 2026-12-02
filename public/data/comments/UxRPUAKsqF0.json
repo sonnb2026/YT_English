@@ -9,8 +9,17 @@
       "text": "This is one of the most fascinating documentaries I've watched this year.",
       "likeCount": 0,
       "publishedAt": "2026-11-28T02:04:00Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugx1TTBl4EH1TOsXASJ4AaABAg.AdjdkM7I0i2AdukP4yNQcY",
+          "author": "@UnseenPlanett",
+          "authorImage": "https://yt3.ggpht.com/_Z9d6YDHjpUFJYxqyNAntelI7UzgkJx0fdICRtJ_tpb_UNvavVPr6EJGeW3_fqRHBARe6ARMIQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you so much! We are glad you found it fascinating.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T09:33:46Z"
+        }
+      ]
     }
   ]
 }
