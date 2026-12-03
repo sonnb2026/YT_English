@@ -42,10 +42,19 @@
       "author": "@JayVetora-mh9kd",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lm_zOZN6FVCMC9XEgozZJNxopPmyd0qspJwRJFxH0emdOvBN8EgbvmEsBy4G2A8EPFaA=s48-c-k-c0x00ffffff-no-rj",
       "text": "9:00am, Seattle washington",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-02T17:00:45Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugzn91s8ylt9kIrIrg14AaABAg.AdvYYoZh-gXAdwTQwasxrn",
+          "author": "@LifewaysTravel",
+          "authorImage": "https://yt3.ggpht.com/zEIUP7JTSLRYsBapGOvVrkua6GZcFwCG0776Ga6DumAQwotrGGnye9htbuzXX_Ij_6GFPMlH=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Good morning to Seattle! ☕️ Thanks for starting your day with us. How’s the weather looking over there this morning?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-03T01:35:13Z"
+        }
+      ]
     },
     {
       "id": "UgwBl83cdQKUpzColvt4AaABAg",

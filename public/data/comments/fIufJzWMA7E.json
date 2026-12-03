@@ -9,8 +9,17 @@
       "text": "Washington DC",
       "likeCount": 0,
       "publishedAt": "2026-12-01T20:43:29Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugwid8SSdS_niCmWGkV4AaABAg.AdtNFGE0O8eAdxJPD2Tkw4",
+          "author": "@RealLifeExplorerUS",
+          "authorImage": "https://yt3.ggpht.com/VOTYeogA3svRHezd2hKC7gXBFQ1MfUJMfk9x8n9MlK41OZrEGw5VaKeMdaByegHiVFZusEPQwKA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you so much for watching video!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-03T09:26:51Z"
+        }
+      ]
     },
     {
       "id": "UgwTdK7rO-bdputh9ft4AaABAg",

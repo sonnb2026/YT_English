@@ -419,8 +419,17 @@
       "text": "Bosnia",
       "likeCount": 5,
       "publishedAt": "2026-09-22T10:58:13Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyO5aL3twwt67CMf3x4AaABAg.Ab34cP1_I6eAdwRPLRs9i0",
+          "author": "@ImpossibleTravel38",
+          "authorImage": "https://yt3.ggpht.com/jIkotvj5_lQhw2mcDlb5BkO-Df2LnjMadSRe9EHitp6aX34LhCuC31_oO3v-YsCuzlJxNDTynA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "It truly is a beautiful country. 🥰🥰🥰",
+          "likeCount": 0,
+          "publishedAt": "2026-12-03T01:17:32Z"
+        }
+      ]
     },
     {
       "id": "UgyG3f7yyfb2Bq2_ya94AaABAg",

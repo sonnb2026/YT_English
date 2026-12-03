@@ -256,8 +256,17 @@
       "text": "Please next videos should be about Hungary and Sweden",
       "likeCount": 2,
       "publishedAt": "2026-10-14T09:45:54Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugz36aUNwoI6gwNFBch4AaABAg.AbwapykMIZ6Adw1BJAr3-Y",
+          "author": "@JonesScarlett-b4z",
+          "authorImage": "https://yt3.ggpht.com/JwH5fC61DzlJPr2c5CpCRFwH5vfLB74dFep-8xVdSatIKL3diRxkxuVlZzal-NvlRiN6J1NFxA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Hello",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T21:28:25Z"
+        }
+      ]
     },
     {
       "id": "UgyV4Hp7L8xbWowAH654AaABAg",
@@ -285,8 +294,17 @@
       "text": "Best wishes & Lot's of Love to Touropia.",
       "likeCount": 2,
       "publishedAt": "2026-10-14T04:03:05Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyhV_eWuvKbTXkwesl4AaABAg.AbvzbAwnaIyAdw15g1khFt",
+          "author": "@JonesScarlett-b4z",
+          "authorImage": "https://yt3.ggpht.com/JwH5fC61DzlJPr2c5CpCRFwH5vfLB74dFep-8xVdSatIKL3diRxkxuVlZzal-NvlRiN6J1NFxA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Hallo",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T21:27:40Z"
+        }
+      ]
     },
     {
       "id": "UgwsQMzNSTBpGtuwp314AaABAg",
@@ -322,10 +340,19 @@
       "author": "@marinsfg9286",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mZshw1drIco1pe7W3yCjqb-YAi_8-qG77-gauOt6AnG0Q=s48-c-k-c0x00ffffff-no-rj",
       "text": "Thank you for this presentation. I have visited some of the locations; they are wonderful.",
-      "likeCount": 6,
+      "likeCount": 7,
       "publishedAt": "2026-10-13T12:58:33Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxTIUjIInr3YJe7Vhh4AaABAg.AbuN5688e2PAdw17vWQe2E",
+          "author": "@JonesScarlett-b4z",
+          "authorImage": "https://yt3.ggpht.com/JwH5fC61DzlJPr2c5CpCRFwH5vfLB74dFep-8xVdSatIKL3diRxkxuVlZzal-NvlRiN6J1NFxA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Hello",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T21:27:58Z"
+        }
+      ]
     }
   ]
 }
