@@ -29,8 +29,17 @@
       "text": "To be honest i don't like the look of that food",
       "likeCount": 2,
       "publishedAt": "2026-12-02T19:14:40Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugy6MWLRNdXytOjPLZ94AaABAg.Advmsd755iSAdyfKyLA9JY",
+          "author": "@ekoflow77",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lqR0uE4GY87CxoYgh_3DzeyZWtBYM46wgNWEF512E=s48-c-k-c0x00ffffff-no-rj",
+          "text": "What's wrong with the look of that food?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-03T22:06:29Z"
+        }
+      ]
     },
     {
       "id": "UgyQxWqUulRXvJSFsw54AaABAg",
