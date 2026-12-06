@@ -1,9 +1,9 @@
 {
   "list": "EnglishTravel",
-  "lastUpdated": "2026-12-05T04:01:51.812Z",
+  "lastUpdated": "2026-12-06T03:39:42.462Z",
   "channelCount": 29,
-  "videoCount": 1165,
-  "quotaUnitsUsed": 730,
+  "videoCount": 1170,
+  "quotaUnitsUsed": 666,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -17,6 +17,18 @@
     {
       "channel": "https://www.youtube.com/@AmazingGlobeDocumentary/videos",
       "error": "Channel not found for \"https://www.youtube.com/@AmazingGlobeDocumentary/videos\""
+    },
+    {
+      "videoId": "uO-0binEH6s",
+      "error": "commentThreads failed: processingFailure"
+    },
+    {
+      "videoId": "o3yYkC0AMeg",
+      "error": "commentThreads failed: processingFailure"
+    },
+    {
+      "videoId": "CNm5urLjnR0",
+      "error": "commentThreads failed: processingFailure"
     },
     {
       "channel": "https://www.youtube.com/@Global_life18",
