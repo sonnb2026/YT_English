@@ -3,14 +3,33 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgxMmioyQsc_e4qTqqZ4AaABAg",
+      "author": "@catherinehiggins336",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mLmmF7yLfGDpxYnTFta8OH2mkf2XZeoWGsgtAxOoM=s48-c-k-c0x00ffffff-no-rj",
+      "text": "I watched from Ireland 🇮🇪,",
+      "likeCount": 0,
+      "publishedAt": "2026-12-08T00:05:14Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "Ugy3cxw3aw2enJ2S9EJ4AaABAg",
       "author": "@AmazingDiscoveriesTopUS",
       "authorImage": "https://yt3.ggpht.com/mWQlW84MbnlW7e78Ln_Hiexvd-tTPHfRZFQKud6DoN3cbWfnlpLwnUJCzCh4l80FPm8TX2xC=s48-c-k-c0x00ffffff-no-rj",
       "text": "Himalayan in Nepal and India",
       "likeCount": 0,
       "publishedAt": "2026-12-07T01:47:30Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugy3cxw3aw2enJ2S9EJ4AaABAg.Ae5n0LJL8uTAe6Co0mgMlJ",
+          "author": "@BestTravelDocumentary4k",
+          "authorImage": "https://yt3.ggpht.com/-UpJl9sxCJX0oihHTPUD2HAANNTOmkdkMIgbWjbPd5VD3n1sam86_3MXfyZZgeL7czhWgLve=s48-c-k-c0x00ffffff-no-rj",
+          "text": "It’s truly incredible how the Himalayas bridge such unique cultures in both India and Nepal! 🏔️ Did any of the mountain scenes in our documentary stand out to you?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-07T05:41:36Z"
+        }
+      ]
     },
     {
       "id": "UgwpG-yb5Dsqj6Vl7814AaABAg",
@@ -19,8 +38,17 @@
       "text": "🙏 Namaste",
       "likeCount": 0,
       "publishedAt": "2026-12-06T21:35:06Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwpG-yb5Dsqj6Vl7814AaABAg.Ae5L7g8UQigAe6Cnel3m5V",
+          "author": "@BestTravelDocumentary4k",
+          "authorImage": "https://yt3.ggpht.com/-UpJl9sxCJX0oihHTPUD2HAANNTOmkdkMIgbWjbPd5VD3n1sam86_3MXfyZZgeL7czhWgLve=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Namaste! 🙏 Thank you for joining us today; which part of the journey through India did you find most inspiring?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-07T05:41:34Z"
+        }
+      ]
     }
   ]
 }
