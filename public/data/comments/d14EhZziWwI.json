@@ -19,8 +19,17 @@
       "text": "fake video alert",
       "likeCount": 0,
       "publishedAt": "2026-12-08T19:07:49Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyxZj-2nAXn_eZuxvF4AaABAg.AeADrjoqmj6AeBZ3rijsyi",
+          "author": "@RealLifeUncovered-u1d",
+          "authorImage": "https://yt3.ggpht.com/OWhXu6zlfgEgLsVgtA5aKyzs6SV7cWvL06wwzjHsMLFjLdZh5Sj4EvOaaIa1BK2LOSVHcv4PqA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "This documentary features firsthand footage and interviews to shed light on the real-life struggles of families living near the Ghazipur landfill.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-09T07:32:21Z"
+        }
+      ]
     },
     {
       "id": "Ugyp5bfyL4mA_1Mdn-Z4AaABAg",
@@ -29,8 +38,17 @@
       "text": "No, you won't see the thumbnail.  AI slop",
       "likeCount": 0,
       "publishedAt": "2026-12-08T17:00:41Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugyp5bfyL4mA_1Mdn-Z4AaABAg.AeA-JbfIfU0AeBZ3UkdH2Y",
+          "author": "@RealLifeUncovered-u1d",
+          "authorImage": "https://yt3.ggpht.com/OWhXu6zlfgEgLsVgtA5aKyzs6SV7cWvL06wwzjHsMLFjLdZh5Sj4EvOaaIa1BK2LOSVHcv4PqA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "This documentary features firsthand footage and interviews to shed light on the real-life struggles of families living near the Ghazipur landfill.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-09T07:32:18Z"
+        }
+      ]
     },
     {
       "id": "Ugwmt-gsSdTuDBe3VsR4AaABAg",
@@ -39,8 +57,17 @@
       "text": "It's heartbreaking to see people living next to mountains of garbage while the rest of the city carries on. Everyone deserves a clean and safe place to live. Great documentary!",
       "likeCount": 0,
       "publishedAt": "2026-12-08T13:56:08Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugwmt-gsSdTuDBe3VsR4AaABAg.Ae9fBz0jV-zAeBZ2kmhoR9",
+          "author": "@RealLifeUncovered-u1d",
+          "authorImage": "https://yt3.ggpht.com/OWhXu6zlfgEgLsVgtA5aKyzs6SV7cWvL06wwzjHsMLFjLdZh5Sj4EvOaaIa1BK2LOSVHcv4PqA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "We appreciate your thoughtful words and hope this documentary helps bring more awareness to the difficult living conditions in these communities.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-09T07:32:12Z"
+        }
+      ]
     }
   ]
 }
