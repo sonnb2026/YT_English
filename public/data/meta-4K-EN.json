@@ -1,9 +1,9 @@
 {
   "list": "4K-EN",
-  "lastUpdated": "2026-12-10T11:05:18.556Z",
-  "channelCount": 56,
-  "videoCount": 4334,
-  "quotaUnitsUsed": 4292,
+  "lastUpdated": "2026-12-11T06:55:55.424Z",
+  "channelCount": 63,
+  "videoCount": 4520,
+  "quotaUnitsUsed": 4113,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -21,6 +21,14 @@
     {
       "channel": "https://www.youtube.com/@GreenOrange-TV",
       "error": "Channel not found for \"https://www.youtube.com/@GreenOrange-TV\""
+    },
+    {
+      "channel": "https://www.youtube.com/@WorldJourney247",
+      "error": "Channel not found for \"https://www.youtube.com/@WorldJourney247\""
+    },
+    {
+      "channel": "https://www.youtube.com/@Horizona-travel",
+      "error": "playlistItems failed: playlistNotFound"
     }
   ],
   "replyErrors": []

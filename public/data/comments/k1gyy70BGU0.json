@@ -1,5 +1,41 @@
 {
   "videoId": "k1gyy70BGU0",
   "disabled": false,
-  "comments": []
+  "comments": [
+    {
+      "id": "Ugx_kfGEV7s9bQpns1l4AaABAg",
+      "author": "@gideonmthembu3322",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_l4B4Et88vx1Nh-zoDUEExgQBXEzbfzBCApObVOvXyroAdDDlnOOH5OFkBTiMvJuqH4ng=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Couldn't understand why the video was rated R",
+      "likeCount": 1,
+      "publishedAt": "2026-12-10T17:39:46Z",
+      "replyCount": 3,
+      "replies": [
+        {
+          "id": "Ugx_kfGEV7s9bQpns1l4AaABAg.AeFDNZyEjblAeG32uD98Au",
+          "author": "@LivingEarthDocs-TV26",
+          "authorImage": "https://yt3.ggpht.com/rwe-0bPoEresu9V0eytfUOYcK9JHB2EtsFwuCN4Yljg2lgNW5OsuU2XgjDxcbmUHiG60q9nY=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Nope! We still place a high value on education.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-11T01:28:48Z"
+        },
+        {
+          "id": "Ugx_kfGEV7s9bQpns1l4AaABAg.AeFDNZyEjblAeG2wHe-2Wg",
+          "author": "@LivingEarthDocs-TV26",
+          "authorImage": "https://yt3.ggpht.com/rwe-0bPoEresu9V0eytfUOYcK9JHB2EtsFwuCN4Yljg2lgNW5OsuU2XgjDxcbmUHiG60q9nY=s48-c-k-c0x00ffffff-no-rj",
+          "text": "It's just an attention-grabbing thumbnail! Our content remains educational and aims to introduce and explore the diverse cultures of different countries.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-11T01:27:46Z"
+        },
+        {
+          "id": "Ugx_kfGEV7s9bQpns1l4AaABAg.AeFDNZyEjblAeFDrZHoGL3",
+          "author": "@退休去哪儿好",
+          "authorImage": "https://yt3.ggpht.com/VEaFKN1zQW_wgRkaceQ5mthoIKUHcAwwecKkXoJKt3ThGad5dX9FIidqYiqYvdVJkAzWMt9YjQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "This guy is a click-bait",
+          "likeCount": 1,
+          "publishedAt": "2026-12-10T17:44:00Z"
+        }
+      ]
+    }
+  ]
 }
