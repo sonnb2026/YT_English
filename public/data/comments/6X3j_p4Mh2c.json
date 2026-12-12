@@ -9,18 +9,36 @@
       "text": "Yogurt soup delicious ❤it.",
       "likeCount": 0,
       "publishedAt": "2026-12-10T15:22:00Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugy5BzMkOGIs7i8Ydgl4AaABAg.AeEybXzeqaFAeHgFlMsMxK",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "A warm bowl of yogurt soup in a village kitchen sounds just right for a winter evening. Thanks for sharing!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-11T16:39:19Z"
+        }
+      ]
     },
     {
       "id": "UgwJ7gDU_DJOXICbKI54AaABAg",
       "author": "@SohilaTolouie",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_n-ipYGNyWfz12ONyTS5rSab8KjOyO2zchxWqeHFrPUeLIIa2HS4OmlreGaAFKDd_6j1g=s48-c-k-c0x00ffffff-no-rj",
       "text": "Aobghost (meat stew) yammy.",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-10T15:21:17Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwJ7gDU_DJOXICbKI54AaABAg.AeEyXMROhlAAeHgFrYcsV5",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Abgoosht slow-cooked in a stone pot is hard to beat — and mashing the meat and chickpeas yourself is half the fun.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-11T16:39:20Z"
+        }
+      ]
     },
     {
       "id": "Ugz9AbkT7fwMBTRLSHd4AaABAg",

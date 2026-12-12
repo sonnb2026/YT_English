@@ -1,5 +1,35 @@
 {
   "videoId": "OTO4exlZ7sU",
   "disabled": false,
-  "comments": []
+  "comments": [
+    {
+      "id": "UgxQB7F7yj1vlEsHtwN4AaABAg",
+      "author": "@Bernard-j6g",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lv0OFps6rQfOJXt8we0yI9P8dnXzZOfyhHIqURAjzP3hPbyhf73dY6hsoaN2U8skzHMQ=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Fine documentary - great work - many thanks.",
+      "likeCount": 0,
+      "publishedAt": "2026-12-11T18:41:01Z",
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxQB7F7yj1vlEsHtwN4AaABAg.AeHuB3WZcCTAeIbv2WMQGY",
+          "author": "@truehorizons66",
+          "authorImage": "https://yt3.ggpht.com/ZWRHD3ekbdJF2m5Bx2raTHNMRW6L4Cal9783mVTs3SHwwf6-2cP5oAKE8EfU6JD_NcmMYBdd7A=s48-c-k-c0x00ffffff-no-rj",
+          "text": "It’s a pleasure to hear that, thank you for watching our documentary! ❤️",
+          "likeCount": 0,
+          "publishedAt": "2026-12-12T01:20:39Z"
+        }
+      ]
+    },
+    {
+      "id": "Ugyo6dN0-pnlK92evPd4AaABAg",
+      "author": "@LUISA-rj8oe",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lH1zJmlsA1WqGJZyMpgTbIfXRnmiC714MlofQqnMaTuRgkpG4o42a60HhOGPyJpAPAuA=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Che  paura  !!!!",
+      "likeCount": 0,
+      "publishedAt": "2026-12-11T15:38:12Z",
+      "replyCount": 0,
+      "replies": []
+    }
+  ]
 }

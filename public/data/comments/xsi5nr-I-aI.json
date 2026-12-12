@@ -88,8 +88,17 @@
       "text": "This guys voice is abrasive",
       "likeCount": 1,
       "publishedAt": "2026-10-11T06:03:32Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxrQToqu1VXpihAEPV4AaABAg.AboU-gEeWwcAeJ2zpmI_4y",
+          "author": "@BirdingLordHowe",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kdP1ngwsrann0_glorxCDtboQmjavkWz1qSsrGvg=s48-c-k-c0x00ffffff-no-rj",
+          "text": "It's an AI voiceover.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-12T05:25:58Z"
+        }
+      ]
     },
     {
       "id": "UgyEwL4N-d89cqygMZ94AaABAg",
@@ -235,25 +244,6 @@
       "publishedAt": "2026-09-14T12:21:10Z",
       "replyCount": 0,
       "replies": []
-    },
-    {
-      "id": "UgzY2hWhqpbXkJN8BjV4AaABAg",
-      "author": "@HiddenGemsTravel-v3w",
-      "authorImage": "https://yt3.ggpht.com/WFabAlKFWc5IKfCLOSQmYbSKy8hbm6lb6QMHsqxRvrcXoinEwiOMbSS4QcRSOEPefPnUAD22eUk=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Lord Howe Island looks like the definition of paradise—pristine beaches, crystal-clear waters, dramatic mountains, and nature carefully protected from mass tourism.",
-      "likeCount": 5,
-      "publishedAt": "2026-09-08T03:39:52Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgzY2hWhqpbXkJN8BjV4AaABAg.AaUFKdiben5AaUGl4ysWma",
-          "author": "@themaps26",
-          "authorImage": "https://yt3.ggpht.com/J0T_UHrL_J2b88VBZJ6h0slDc22IkTPXiJJQ_fN7YlNj5L230LIHxQ7uvBnMryUHOsxqbC-8=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Right?! It’s literally paradise. So cool to see a place where conservation actually wins. Thanks for dropping by! 🌊",
-          "likeCount": 1,
-          "publishedAt": "2026-09-08T03:52:21Z"
-        }
-      ]
     }
   ]
 }
