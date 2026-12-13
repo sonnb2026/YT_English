@@ -1,9 +1,9 @@
 {
   "list": "EnglishTravel",
-  "lastUpdated": "2026-12-12T12:05:37.184Z",
+  "lastUpdated": "2026-12-13T09:53:20.444Z",
   "channelCount": 29,
-  "videoCount": 1190,
-  "quotaUnitsUsed": 700,
+  "videoCount": 1195,
+  "quotaUnitsUsed": 876,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -15,8 +15,16 @@
   "allKeysExhausted": false,
   "errors": [
     {
+      "channel": "https://www.youtube.com/channel/UC6sA5LqSqfVNN3Zl5qM-ohw",
+      "error": "Channel not found for \"https://www.youtube.com/channel/UC6sA5LqSqfVNN3Zl5qM-ohw\""
+    },
+    {
       "channel": "https://www.youtube.com/@AmazingGlobeDocumentary/videos",
       "error": "Channel not found for \"https://www.youtube.com/@AmazingGlobeDocumentary/videos\""
+    },
+    {
+      "channel": "https://www.youtube.com/@DiscoveringTheWorld6868",
+      "error": "Channel not found for \"https://www.youtube.com/@DiscoveringTheWorld6868\""
     },
     {
       "channel": "https://www.youtube.com/@Global_life18",
