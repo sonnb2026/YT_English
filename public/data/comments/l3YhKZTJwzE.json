@@ -3,14 +3,33 @@
   "disabled": false,
   "comments": [
     {
+      "id": "Ugw5ThFUJDe82RZPAlF4AaABAg",
+      "author": "@karendenman2174",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lpekzJXzXlzTpJpTRZG8rbgAFUljJiV3Zfm-D9YOQ=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Oregon coast USA , 8:30 pm….50 deg. rainy evening",
+      "likeCount": 0,
+      "publishedAt": "2026-12-14T05:44:52Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgylbVdtd12TaZVa3l14AaABAg",
       "author": "@m.walden9413",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_k-2Q16MrqazKOg5ZidifQx3A-qJSv_1ob4ZMNX8jwtzlpQ=s48-c-k-c0x00ffffff-no-rj",
       "text": "USA, Maryland on 12/12//26 -  Temp is about 40 degrees F",
       "likeCount": 0,
       "publishedAt": "2026-12-13T01:20:05Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgylbVdtd12TaZVa3l14AaABAg.AeLBdlbdGebAeMJY9u36W1",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Greetings to USA 🇺🇸, and thanks for joining us on our journey through the beautiful landscapes of Wakhan! ❤️",
+          "likeCount": 0,
+          "publishedAt": "2026-12-13T11:48:19Z"
+        }
+      ]
     },
     {
       "id": "Ugx5eOXmZKTEKn-NhyB4AaABAg",
@@ -19,8 +38,17 @@
       "text": "Cincinnati, Ohio  57Deg F",
       "likeCount": 0,
       "publishedAt": "2026-12-12T21:37:47Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugx5eOXmZKTEKn-NhyB4AaABAg.AeKnCbvh1T3AeMJ_QwP57G",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Greetings to Ohio, and thanks for joining us on our journey through the beautiful landscapes of Wakhan! ❤️",
+          "likeCount": 0,
+          "publishedAt": "2026-12-13T11:48:38Z"
+        }
+      ]
     },
     {
       "id": "UgyhmeV7a4Q0jhAPf2x4AaABAg",
@@ -29,8 +57,17 @@
       "text": "Very interesting way of life and culture...",
       "likeCount": 1,
       "publishedAt": "2026-12-12T04:19:01Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyhmeV7a4Q0jhAPf2x4AaABAg.AeIwKSsE8IBAeMJhTw_dti",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thanks a lot for the appreciaiton!",
+          "likeCount": 1,
+          "publishedAt": "2026-12-13T11:49:44Z"
+        }
+      ]
     },
     {
       "id": "UgyuAqhBNT9wxrhafp14AaABAg",
@@ -1868,25 +1905,6 @@
       "publishedAt": "2026-10-31T09:46:00Z",
       "replyCount": 0,
       "replies": []
-    },
-    {
-      "id": "UgwtXh4Nk0FZARJfnVB4AaABAg",
-      "author": "@sameersingbal6126",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nKJh3qF8ERf9yz_hKsA-hU3iyfWy0odgbuFhVc2TUJ9ks=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Mumbai 32 deg C",
-      "likeCount": 0,
-      "publishedAt": "2026-10-31T08:01:03Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgwtXh4Nk0FZARJfnVB4AaABAg.AccBLzpzxOkAccWrfah9jr",
-          "author": "@PlanetVista4K",
-          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Greetings to India—thanks for tuning in to our documentary!",
-          "likeCount": 0,
-          "publishedAt": "2026-10-31T11:09:01Z"
-        }
-      ]
     }
   ]
 }

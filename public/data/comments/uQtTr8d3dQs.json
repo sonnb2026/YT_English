@@ -76,8 +76,17 @@
       "text": "You're really  into politics",
       "likeCount": 0,
       "publishedAt": "2026-11-29T00:55:34Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwsSw_WP2mkSGUNWLZ4AaABAg.Adm5hz2545lAeOduXt9oUN",
+          "author": "@RemoteEarthJourneys",
+          "authorImage": "https://yt3.ggpht.com/1DNdGGDiQm5l2BEvwcxTKHsCRGNwLCfnWSuzmDoY5wMMRaRgAYmIiJo9r9LNyR60V7CBmX6nhQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Our goal is to document how different communities navigate their unique local challenges and the complex decisions that shape their future.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-14T09:33:30Z"
+        }
+      ]
     },
     {
       "id": "Ugxqad4GYm25JJTOlr14AaABAg",
