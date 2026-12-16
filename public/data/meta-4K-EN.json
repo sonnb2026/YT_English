@@ -1,9 +1,9 @@
 {
   "list": "4K-EN",
-  "lastUpdated": "2026-12-15T16:29:16.386Z",
+  "lastUpdated": "2026-12-16T10:11:04.254Z",
   "channelCount": 63,
-  "videoCount": 4485,
-  "quotaUnitsUsed": 4668,
+  "videoCount": 4488,
+  "quotaUnitsUsed": 5381,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -11,7 +11,7 @@
     "fallbackMaxHours": 48,
     "maxSnapshots": 10
   },
-  "liveCount": 2,
+  "liveCount": 3,
   "allKeysExhausted": false,
   "errors": [
     {
@@ -21,6 +21,10 @@
     {
       "channel": "https://www.youtube.com/@GreenOrange-TV",
       "error": "Channel not found for \"https://www.youtube.com/@GreenOrange-TV\""
+    },
+    {
+      "channel": "https://www.youtube.com/@SunnyTravel4K/videos",
+      "error": "Channel not found for \"https://www.youtube.com/@SunnyTravel4K/videos\""
     },
     {
       "channel": "https://www.youtube.com/@WorldJourney247",

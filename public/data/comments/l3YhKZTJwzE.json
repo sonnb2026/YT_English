@@ -85,8 +85,17 @@
       "text": "Київ!",
       "likeCount": 0,
       "publishedAt": "2026-12-11T23:52:13Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyuAqhBNT9wxrhafp14AaABAg.AeISnPO8wv1AeSs5_uqI2J",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Вітаємо Київ! ❤️",
+          "likeCount": 0,
+          "publishedAt": "2026-12-16T00:54:26Z"
+        }
+      ]
     },
     {
       "id": "UgyGz82KzjYVDoRrRAl4AaABAg",
