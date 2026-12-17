@@ -1,9 +1,9 @@
 {
   "list": "EnglishTravel",
-  "lastUpdated": "2026-12-16T10:03:15.493Z",
+  "lastUpdated": "2026-12-17T02:57:17.563Z",
   "channelCount": 29,
-  "videoCount": 1207,
-  "quotaUnitsUsed": 800,
+  "videoCount": 1210,
+  "quotaUnitsUsed": 427,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -17,6 +17,10 @@
     {
       "channel": "https://www.youtube.com/channel/UC6sA5LqSqfVNN3Zl5qM-ohw",
       "error": "Channel not found for \"https://www.youtube.com/channel/UC6sA5LqSqfVNN3Zl5qM-ohw\""
+    },
+    {
+      "channel": "https://www.youtube.com/@EpicWorldDiscoveries-m2g/videos",
+      "error": "Channel not found for \"https://www.youtube.com/@EpicWorldDiscoveries-m2g/videos\""
     },
     {
       "channel": "https://www.youtube.com/@AmazingGlobeDocumentary/videos",

@@ -1,9 +1,9 @@
 {
   "list": "4K-EN",
-  "lastUpdated": "2026-12-16T10:11:04.254Z",
+  "lastUpdated": "2026-12-17T03:01:41.687Z",
   "channelCount": 63,
-  "videoCount": 4488,
-  "quotaUnitsUsed": 5381,
+  "videoCount": 4504,
+  "quotaUnitsUsed": 3176,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -32,7 +32,7 @@
     },
     {
       "channel": "https://www.youtube.com/@Horizona-travel",
-      "error": "playlistItems failed: playlistNotFound"
+      "error": "Channel not found for \"https://www.youtube.com/@Horizona-travel\""
     }
   ],
   "replyErrors": []
