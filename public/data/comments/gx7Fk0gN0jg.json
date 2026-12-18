@@ -107,14 +107,22 @@
       "text": "interested information watching from The Bahamas",
       "likeCount": 2,
       "publishedAt": "2026-09-22T14:45:46Z",
-      "replyCount": 1,
+      "replyCount": 2,
       "replies": [
+        {
+          "id": "Ugxna3u3Ks3d8aAJk_x4AaABAg.Ab3Uf5CaiFmAeVgiksmDvW",
+          "author": "@JosephArmbrister",
+          "authorImage": "https://yt3.ggpht.com/YpGivGaLDZ6IeZ4Dk5ePDrdchVXgG9EUVJo4X-NiRtN7-1ZYtwczU3VJq-YLe83n8CY-FQBzfM4=s48-c-k-c0x00ffffff-no-rj",
+          "text": "@RealLifeExplorerUS you are welcome",
+          "likeCount": 0,
+          "publishedAt": "2026-12-17T03:12:47Z"
+        },
         {
           "id": "Ugxna3u3Ks3d8aAJk_x4AaABAg.Ab3Uf5CaiFmAeVeUtAsQAb",
           "author": "@RealLifeExplorerUS",
           "authorImage": "https://yt3.ggpht.com/VOTYeogA3svRHezd2hKC7gXBFQ1MfUJMfk9x8n9MlK41OZrEGw5VaKeMdaByegHiVFZusEPQwKA=s48-c-k-c0x00ffffff-no-rj",
           "text": "I really appreciate you joining us",
-          "likeCount": 0,
+          "likeCount": 1,
           "publishedAt": "2026-12-17T02:53:17Z"
         }
       ]

@@ -3,14 +3,33 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgxpCfRdRYujFv9PvMl4AaABAg",
+      "author": "@monicahaughton491",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mRvU1m207i6oo82iUkauL_qo7JpGda_8HL5PzDTflBOww=s48-c-k-c0x00ffffff-no-rj",
+      "text": "NYC",
+      "likeCount": 0,
+      "publishedAt": "2026-12-17T18:29:52Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgyDmaNZutRNl-IsXvN4AaABAg",
       "author": "@jolymore",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kTOWAGNn7Lq_R9dvlmXqexPWfVGyulU4DQja3mboyuO7s=s48-c-k-c0x00ffffff-no-rj",
       "text": "I live on Gabriola Island...one of the Gulf Islands between BC and Vancouver island.  A paradise, really, except that it rains A LOT in the winter (very seldom snow, tho').",
       "likeCount": 0,
       "publishedAt": "2026-12-16T20:54:39Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyDmaNZutRNl-IsXvN4AaABAg.AeV0SBbEkPiAeVjau2TYcO",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Greetings to you on Gabriola Island, thank you for sharing a glimpse of your home with us! 🌊",
+          "likeCount": 0,
+          "publishedAt": "2026-12-17T03:37:56Z"
+        }
+      ]
     },
     {
       "id": "Ugyh36XKqgONZmzYJHV4AaABAg",
@@ -325,16 +344,7 @@
       "likeCount": 0,
       "publishedAt": "2026-11-08T08:49:16Z",
       "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgwunGQXD1TryAm4Tkx4AaABAg.AcwsE47zjQGAcxd1PPSQRo",
-          "author": "@PlanetVista4K",
-          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Greetings to Australia, we hope you find our documentary interesting!",
-          "likeCount": 0,
-          "publishedAt": "2026-11-08T15:55:42Z"
-        }
-      ]
+      "replies": []
     },
     {
       "id": "UgwnEh6mjPXFIoSCfVV4AaABAg",
@@ -1311,16 +1321,7 @@
       "likeCount": 2,
       "publishedAt": "2026-10-27T12:47:09Z",
       "replyCount": 1,
-      "replies": [
-        {
-          "id": "Ugw7CfHatSOmlAduIO94AaABAg.AcTOuscbgZ3AcUl4F9YM9v",
-          "author": "@PlanetVista4K",
-          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
-          "text": "We appreciate you watching our documentary from India! ✨",
-          "likeCount": 0,
-          "publishedAt": "2026-10-28T01:28:47Z"
-        }
-      ]
+      "replies": []
     },
     {
       "id": "UgyFnGH5C7y8SL5fXVV4AaABAg",
