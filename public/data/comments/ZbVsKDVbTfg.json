@@ -9,8 +9,25 @@
       "text": "Watching from Spain. It’s 22:09",
       "likeCount": 0,
       "publishedAt": "2026-12-17T21:10:09Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 2,
+      "replies": [
+        {
+          "id": "UgwTpCpxM9FsNWei6kx4AaABAg.AeXc0aMlYepAe_AD1P1gSs",
+          "author": "@juliamccarthy6695",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_m5WwmOmUHw3W6o8jA0ECVcPqAHHPiMtGg1DbqeV4Q=s48-c-k-c0x00ffffff-no-rj",
+          "text": "@Earthcuecosta blanca ❤",
+          "likeCount": 0,
+          "publishedAt": "2026-12-18T20:56:10Z"
+        },
+        {
+          "id": "UgwTpCpxM9FsNWei6kx4AaABAg.AeXc0aMlYepAeZTYJfZ8Ua",
+          "author": "@Earthcue",
+          "authorImage": "https://yt3.ggpht.com/iQz_3dWSTJp44j0m4mCXBNiaYUbd6OG3TbJ2ShLfVxB9Cn7GAzNOxVX5kHYk_aECUy4uZxMkaQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Hello to Spain! 22:09 sounds like a perfect time for a trip to Tanzania from the couch 😄 Which part of Spain are you in?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-18T14:25:51Z"
+        }
+      ]
     }
   ]
 }
