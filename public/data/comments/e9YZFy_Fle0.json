@@ -74,8 +74,17 @@
       "text": "It is Türkiye not turkey…",
       "likeCount": 0,
       "publishedAt": "2026-11-18T16:01:55Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyAleuyhmWxnJmVNFp4AaABAg.AdMOgerKnpcAebvOhEBQ8D",
+          "author": "@mjperez2646",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_li16xuK4avtiXrRTXPBDbdYiYKJYalf8bgwlBmfok=s48-c-k-c0x00ffffff-no-rj",
+          "text": "What? It depends where you are in the world and what language you speak, please!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-19T22:35:40Z"
+        }
+      ]
     },
     {
       "id": "UgygMsfRxXJ6N2zt8Ft4AaABAg",
@@ -122,7 +131,7 @@
       "author": "@Sumithalalith",
       "authorImage": "https://yt3.ggpht.com/XFLyj___YDiysiYmcNa_3UFcDFdXSPUnzhHNIpjTmreCf1FEXIP9JNVJoK3GBkV1YLWm8sLCdg=s48-c-k-c0x00ffffff-no-rj",
       "text": "I love to visit Turkiye in my life time and stand on Bosphorus Bridge which connect two continents.",
-      "likeCount": 1,
+      "likeCount": 2,
       "publishedAt": "2026-10-07T10:07:23Z",
       "replyCount": 1,
       "replies": [
@@ -155,35 +164,6 @@
       "publishedAt": "2026-09-23T05:20:38Z",
       "replyCount": 0,
       "replies": []
-    },
-    {
-      "id": "UgzOlcjf2q8f3Izpiip4AaABAg",
-      "author": "@MarioGarcia-y9b",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mNEAv5MPjwUYT_oMN-I_oKxZXRDcwTzQ5m2dLC8BLZIN_r2XL_arB8rM0NkGGWBLQJXQ=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Kudos🎉too old to see in person but profound to participate in ur medium.Thank s",
-      "likeCount": 2,
-      "publishedAt": "2026-09-19T17:13:55Z",
-      "replyCount": 0,
-      "replies": []
-    },
-    {
-      "id": "UgwkGIezrY9Uu4modG94AaABAg",
-      "author": "@KoosmanMccray",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_n3Xx1mvCz_szHdpA0RIWCc5V_SU_8pU0mTDoG0t2ChO9BdC1UxtAQdNr99K6YVG_TEcg=s48-c-k-c0x00ffffff-no-rj",
-      "text": "The way you present is top notch I enjoyed every second of it.",
-      "likeCount": 3,
-      "publishedAt": "2026-09-14T04:54:39Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgwkGIezrY9Uu4modG94AaABAg.AaipeaMW_3cAb52ueTo495",
-          "author": "@MuzahirSultana",
-          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mNEAv5MPjwUYT_oMN-I_oKxZXRDcwTzQ5m2dLC8BLZIN_r2XL_arB8rM0NkGGWBLQJXQ=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Churches places are awesome",
-          "likeCount": 0,
-          "publishedAt": "2026-09-23T05:21:42Z"
-        }
-      ]
     }
   ]
 }
