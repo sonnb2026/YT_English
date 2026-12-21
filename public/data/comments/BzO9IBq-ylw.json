@@ -26,10 +26,19 @@
       "author": "@sohrabamiri7917",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lNV9nTCBkqBP7Wy65En6vGhFdU8WKtfAVDtdmGEu8=s48-c-k-c0x00ffffff-no-rj",
       "text": "How is the weather \nIn the winter  ?",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-20T00:28:45Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxoZ0JVsHoyCLO-jbB4AaABAg.Aec7KuPrCIWAecZuRe0PYp",
+          "author": "@ND_Films_4K",
+          "authorImage": "https://yt3.ggpht.com/t6lmTJKNmvww7DOU26ZYCdpUHqhIc23F-7ODNXFiGhjQ708ESyfRRERX03urma7WAMz_rOcq=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thanks for watching! Winter in Slovenia depends on where you are. Ljubljana is cold, with nights often dipping below freezing and occasional snow. The Julian Alps are colder and much snowier, while coastal towns like Piran are milder, with daytime temperatures around 9–10°C (48–50°F).",
+          "likeCount": 1,
+          "publishedAt": "2026-12-20T04:38:24Z"
+        }
+      ]
     },
     {
       "id": "UgzyW3dsivpMtiCxhwN4AaABAg",

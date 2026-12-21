@@ -3,6 +3,25 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgyvHuFuq9gup7ppyyV4AaABAg",
+      "author": "@Neighbour_Al",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nmfHNmXTumkOB1-qeWuKB0Xjp6zvQtNRVwrQbrxGVFIQ=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Could an onshore CODAR station add useful data to what is known about tge shoal?",
+      "likeCount": 1,
+      "publishedAt": "2026-12-20T03:00:32Z",
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyvHuFuq9gup7ppyyV4AaABAg.AecOhgw4yIhAecrbDnlVxx",
+          "author": "@HiddenCanada",
+          "authorImage": "https://yt3.ggpht.com/-hummO1nM2HXvjD9upomjlBb2pDcpGErrQfVDM7aj849V1nr61FOW9x3yOlk9QUnkS62XkHx8w=s48-c-k-c0x00ffffff-no-rj",
+          "text": "That's a really interesting suggestion! CODAR could potentially reveal how surface currents behave around the shoal. The challenge is that freshwater significantly limits radar range, and the shoal is over 60 km offshore. Combining surface measurements with the underwater current sensors Rennie's team deployed would be fascinating to see.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-20T07:21:48Z"
+        }
+      ]
+    },
+    {
       "id": "UgwNQYNnBJQ3FolZMrh4AaABAg",
       "author": "@TheNighter",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_ndXheHcnsSTMM2zFTzmmVCwbhg6RJjfhkx-y-V8kEm=s48-c-k-c0x00ffffff-no-rj",
@@ -432,7 +451,7 @@
           "author": "@HiddenCanada",
           "authorImage": "https://yt3.ggpht.com/-hummO1nM2HXvjD9upomjlBb2pDcpGErrQfVDM7aj849V1nr61FOW9x3yOlk9QUnkS62XkHx8w=s48-c-k-c0x00ffffff-no-rj",
           "text": "Haha, Canada already tried dynamite in 1934, and the mountain barely noticed! 😂 I think the lake trout would prefer we leave it alone this time.",
-          "likeCount": 1,
+          "likeCount": 2,
           "publishedAt": "2026-12-15T21:28:03Z"
         }
       ]
