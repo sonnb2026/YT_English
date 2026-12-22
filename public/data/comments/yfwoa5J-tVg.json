@@ -106,8 +106,8 @@
     },
     {
       "id": "UgyTeoWWDP_kcTX_vgJ4AaABAg",
-      "author": "@WherePeopleLive8386",
-      "authorImage": "https://yt3.ggpht.com/ceYqWmFdYxXWGKLIp4OKFfY73oNaEIs7CzyiqZD1FuIyoWKlO70Pj573ap1PjUfJTYmvYINwygw=s48-c-k-c0x00ffffff-no-rj",
+      "author": "@CronicasDelOesteTV1",
+      "authorImage": "https://yt3.ggpht.com/2vqSueelyRtx0ed6-kwQ_ZCzhrbDj2fJhtiQ6_0wiTK3WiwM9LLsTt_nPDP57eTupIev8HzF=s48-c-k-c0x00ffffff-no-rj",
       "text": "The contrast at the heart of Mahé is striking: Africa's richest country on paper, yet almost everything in the shops has to be shipped in, so daily life stays expensive even with good salaries. Victoria being one of the smallest capitals in the world while the island still feels so spread out and green says a lot about how life actually works there.",
       "likeCount": 1,
       "publishedAt": "2026-11-17T08:40:07Z",
@@ -350,10 +350,19 @@
       "author": "@oliviaesparon7817",
       "authorImage": "https://yt3.ggpht.com/OVvYXyHoRJJAc75PZdhplQHgNS3Lu7hIBgQay8k_bhNNrmvitbRoEDqTlgizU4LAUsrnfj36OCY=s48-c-k-c0x00ffffff-no-rj",
       "text": "Octopus curry",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-11-13T15:49:53Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzeJZbYGQloOvepoYR4AaABAg.Ad9VL7jjqDoAehNIbur9Gv",
+          "author": "@LifewaysTravel",
+          "authorImage": "https://yt3.ggpht.com/zEIUP7JTSLRYsBapGOvVrkua6GZcFwCG0776Ga6DumAQwotrGGnye9htbuzXX_Ij_6GFPMlH=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Octopus curry sounds amazing! 😋 What's the secret to making it the traditional Seychellois way?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-22T01:24:26Z"
+        }
+      ]
     },
     {
       "id": "UgwnkH3LfVlmNmcJ7fB4AaABAg",
@@ -416,10 +425,19 @@
       "author": "@mrsmarfo3703",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kZA1cEjfZJdY2pKwmpz_42zAUT2nfjiD7l4uL2oiY=s48-c-k-c0x00ffffff-no-rj",
       "text": "Great fish",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-11-13T13:20:58Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwAalIKHRQj2SihNMJ4AaABAg.Ad9EISOIusgAehNX_GzSZa",
+          "author": "@LifewaysTravel",
+          "authorImage": "https://yt3.ggpht.com/zEIUP7JTSLRYsBapGOvVrkua6GZcFwCG0776Ga6DumAQwotrGGnye9htbuzXX_Ij_6GFPMlH=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Fresh seafood is certainly one of the highlights of island life! 😋 What's your favorite way to prepare fish?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-22T01:26:29Z"
+        }
+      ]
     }
   ]
 }
