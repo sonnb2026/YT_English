@@ -28,15 +28,24 @@
       "text": "U  S   A Neyork",
       "likeCount": 0,
       "publishedAt": "2026-12-23T01:16:37Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzfEh54iVMjPOta9ul4AaABAg.AejwCD-HsggAekpre7fGiT",
+          "author": "@LifewaysTravel",
+          "authorImage": "https://yt3.ggpht.com/zEIUP7JTSLRYsBapGOvVrkua6GZcFwCG0776Ga6DumAQwotrGGnye9htbuzXX_Ij_6GFPMlH=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Sending warm greetings to New York! ❤️ What connections do you have with The Gambia?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-23T09:40:29Z"
+        }
+      ]
     },
     {
       "id": "Ugwg4jiT8ZhrjkFS_SV4AaABAg",
       "author": "@inesgla2058",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kf5iU-tF4Yf3f77tJgp_Bi7O0KMf2uf-XZd97caN0Ovz3N5sWcy3faByUleBblQUb7uQ=s48-c-k-c0x00ffffff-no-rj",
       "text": "Aus Deutschland",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-22T18:01:29Z",
       "replyCount": 0,
       "replies": []
@@ -46,10 +55,19 @@
       "author": "@erikmaris9456",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kAnNHU2eL1ikLZfsXma22i03ZE6G6f4bQdkbnSrY6gfWA=s48-c-k-c0x00ffffff-no-rj",
       "text": "Belgium 13:20 hours",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-22T12:19:57Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugwh0iaFhCLlq0uppPt4AaABAg.AeiYJgAKy_0AekqNpAXxmz",
+          "author": "@LifewaysTravel",
+          "authorImage": "https://yt3.ggpht.com/zEIUP7JTSLRYsBapGOvVrkua6GZcFwCG0776Ga6DumAQwotrGGnye9htbuzXX_Ij_6GFPMlH=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Warm greetings to Belgium! 🇧🇪❤️ Thanks for spending part of your afternoon exploring The Gambia with us. What surprised you most about life in this country?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-23T09:45:01Z"
+        }
+      ]
     },
     {
       "id": "UgyMO5mYThxj0MMD_UV4AaABAg",
@@ -235,8 +253,8 @@
     },
     {
       "id": "Ugx5Wm2Fd8b_g8k3hut4AaABAg",
-      "author": "@CowrieCineStudios",
-      "authorImage": "https://yt3.ggpht.com/gRtoA0sMW8pM9F0rcg36m5yFhU3xk9iBlFsuOyAAUDcao4BjRFk1-c1KHu_MZEvK9E12BTrZBE8=s48-c-k-c0x00ffffff-no-rj",
+      "author": "@UnderTheApacheSun",
+      "authorImage": "https://yt3.ggpht.com/iQRsQcMsiTzmTC23NZEAz7I84RDKgmfSsMYNxqW0E1issYWmXnR0Ky-sEim03DjJuchWf9wblD0=s48-c-k-c0x00ffffff-no-rj",
       "text": "I find it fascinating how one of Africa's smallest countries can have such a unique way of life. The Gambia proves that a country's size doesn't define its story. Could you imagine living here?",
       "likeCount": 1,
       "publishedAt": "2026-11-02T00:06:54Z",
@@ -1367,7 +1385,7 @@
       "author": "@BarbaraJeanBadjan",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kx7LRXG9JxEQPwGG5Y-3-amHKIcX2nDJF5PElO758mf4e-_81WiP_1aIdW3MoO0j1Pgg=s48-c-k-c0x00ffffff-no-rj",
       "text": "As a Gambian, I found this video quite interesting to watch, especially seeing someone talk about what it’s like to live in The Gambia. Some of the information shared is indeed accurate. However, I noticed that quite a lot of the visuals used are not actually from The Gambia. Some appear to be from other parts of Africa, while many others look AI-generated. \n\nIt would be great to see more authentic Gambian footage and images, because the real Gambia has so much to show. Using visuals from other countries can unfortunately give viewers a misleading idea of what the country actually looks like. 🇬🇲",
-      "likeCount": 21,
+      "likeCount": 23,
       "publishedAt": "2026-09-27T16:38:18Z",
       "replyCount": 4,
       "replies": [

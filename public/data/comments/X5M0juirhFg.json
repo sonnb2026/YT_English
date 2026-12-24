@@ -57,8 +57,17 @@
       "text": "This video is so accurate and so good! Love it!",
       "likeCount": 1,
       "publishedAt": "2026-12-18T07:20:38Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxE3DL0-qfaiNgXlsx4AaABAg.AeYhsyrjP-2AelI94jCEVh",
+          "author": "@TOURGUIDE-05",
+          "authorImage": "https://yt3.ggpht.com/n8pzlEL2E7Nic6elOsdea1BIWavVw-A-Al_lvcDVz3CltIELOn4lzHO6_eCb-9RdtGRLVoWFXhM=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you for watching",
+          "likeCount": 0,
+          "publishedAt": "2026-12-23T13:56:25Z"
+        }
+      ]
     },
     {
       "id": "Ugznvsj3O5mVzzvQOgF4AaABAg",

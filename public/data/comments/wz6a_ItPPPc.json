@@ -9,8 +9,17 @@
       "text": "Greetings from Malmö, Sweden.",
       "likeCount": 0,
       "publishedAt": "2026-12-22T21:04:35Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxL3tMTXOk4iJrJUzR4AaABAg.AejUMCIKjGJAekboZhQX-A",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Hello to Malmö! Thanks for joining us all the way from Sweden to explore life in North Korea.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-23T07:37:44Z"
+        }
+      ]
     },
     {
       "id": "UgyisRhF8ablf0W6j4Z4AaABAg",

@@ -1,9 +1,9 @@
 {
   "list": "EnglishTravel",
-  "lastUpdated": "2026-12-23T03:01:55.972Z",
+  "lastUpdated": "2026-12-24T03:00:02.919Z",
   "channelCount": 29,
-  "videoCount": 1239,
-  "quotaUnitsUsed": 632,
+  "videoCount": 1247,
+  "quotaUnitsUsed": 587,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -33,6 +33,10 @@
     {
       "channel": "https://www.youtube.com/@Global_life18",
       "error": "Channel not found for \"https://www.youtube.com/@Global_life18\""
+    },
+    {
+      "channel": "https://www.youtube.com/@EmpireLore2",
+      "error": "playlistItems failed: playlistNotFound"
     }
   ],
   "replyErrors": []

@@ -13,6 +13,16 @@
       "replies": []
     },
     {
+      "id": "UgxoGuQ9daJIsYFOemd4AaABAg",
+      "author": "@jetteyeknight",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lzmTSNaL6RSbN22WMJolQS2NWGlylgdGmIxgj16dWoiA=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Atlanta, Georgia, USA, 62°F.",
+      "likeCount": 0,
+      "publishedAt": "2026-12-23T17:00:29Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgwEx5dGBk4Brd2TiQh4AaABAg",
       "author": "@TerraLife-b9o",
       "authorImage": "https://yt3.ggpht.com/wOGNfki0R_OiQ8eRi_KIZA19fOjFiOqNfPJAFJayFa_lVNPGYeeARihK6q7_3Jx1QUSGVGeEBA=s48-c-k-c0x00ffffff-no-rj",
@@ -27,10 +37,19 @@
       "author": "@EpicEarth4KTV",
       "authorImage": "https://yt3.ggpht.com/7gag4o3hxxChkjCiIWQAr73iLTp0zT7RLA2CyTFEX5FPYxadDWZYgZmFFDcmDM6jdGwkBBTw0dM=s48-c-k-c0x00ffffff-no-rj",
       "text": "Amazing",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-22T00:45:00Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzPm6D_WDN-H9tBred4AaABAg.AehImm6DhGPAekbqe_mQnO",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you for coming along with us to the Roof of the World!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-23T07:38:01Z"
+        }
+      ]
     },
     {
       "id": "UgxLRQI7Gwvo2REUdH94AaABAg",
@@ -1865,25 +1884,6 @@
           "text": "I'm genuinely amazed by how detailed your comment is! It's fantastic to know exactly where you're watching from and the conditions. Thanks for sharing those fun facts about your location and time!",
           "likeCount": 1,
           "publishedAt": "2026-12-08T01:12:26Z"
-        }
-      ]
-    },
-    {
-      "id": "UgyRXniYwg4QaKb9Ua54AaABAg",
-      "author": "@reynaldoescobedo3788",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_n57LKEka-ER6qkSXS-hKdjqqU4GZ6sTZxhdkNT3oA=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Im from Alton, Texas and the temperature outside is 67 degrees Fahrenheit. The landscape looks beautiful and unbelievable.",
-      "likeCount": 0,
-      "publishedAt": "2026-12-07T19:48:12Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgyRXniYwg4QaKb9Ua54AaABAg.Ae7ighWnRpJAe8Ijng51_0",
-          "author": "@PlanetVista4K",
-          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
-          "text": "67°F in Texas sounds like a perfect day to explore the mountains of Tajikistan from your sofa—thanks for watching!",
-          "likeCount": 0,
-          "publishedAt": "2026-12-08T01:11:56Z"
         }
       ]
     }
