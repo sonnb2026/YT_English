@@ -1,9 +1,9 @@
 {
   "list": "EnglishTravel",
-  "lastUpdated": "2026-12-25T02:52:27.135Z",
+  "lastUpdated": "2026-12-26T02:44:06.111Z",
   "channelCount": 31,
-  "videoCount": 1265,
-  "quotaUnitsUsed": 487,
+  "videoCount": 1274,
+  "quotaUnitsUsed": 813,
   "apiKeysConfigured": 3,
   "vph": {
     "minIntervalHours": 6,
@@ -29,6 +29,10 @@
     {
       "channel": "https://www.youtube.com/@DiscoveringTheWorld6868",
       "error": "Channel not found for \"https://www.youtube.com/@DiscoveringTheWorld6868\""
+    },
+    {
+      "videoId": "izQQOqRZoYg",
+      "error": "commentThreads failed: processingFailure"
     },
     {
       "channel": "https://www.youtube.com/@Global_life18",

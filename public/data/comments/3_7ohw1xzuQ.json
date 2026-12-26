@@ -9,8 +9,17 @@
       "text": "didn't know about this until now",
       "likeCount": 0,
       "publishedAt": "2026-12-24T13:00:07Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugwl1qdUjS1tkLL_YV54AaABAg.AenlV_U8TTkAepr5T9Vubu",
+          "author": "@RealLifeUncovered-u1d",
+          "authorImage": "https://yt3.ggpht.com/OWhXu6zlfgEgLsVgtA5aKyzs6SV7cWvL06wwzjHsMLFjLdZh5Sj4EvOaaIa1BK2LOSVHcv4PqA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "I’m glad this documentary was able to help you learn more about the community in Tondo!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-25T08:27:27Z"
+        }
+      ]
     },
     {
       "id": "UgwT6gp7ZjZY9tWLrEB4AaABAg",
@@ -46,10 +55,19 @@
       "author": "@SHO1989",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nDFgTPVfynSIumpTnd2VnnobJ3ZA308b1MZX1BzUMFwsRh=s48-c-k-c0x00ffffff-no-rj",
       "text": "Damn, that was depressing.",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-19T20:23:53Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzKqloA7JU70GgWIp54AaABAg.AebgJVxMEmkAeprWmJS-lK",
+          "author": "@RealLifeUncovered-u1d",
+          "authorImage": "https://yt3.ggpht.com/OWhXu6zlfgEgLsVgtA5aKyzs6SV7cWvL06wwzjHsMLFjLdZh5Sj4EvOaaIa1BK2LOSVHcv4PqA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "It’s heartbreaking to see what many families in Tondo face every day. Hopefully, sharing their stories can bring more awareness.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-25T08:31:11Z"
+        }
+      ]
     },
     {
       "id": "UgzlYzePZ-l-jbFSnnF4AaABAg",
