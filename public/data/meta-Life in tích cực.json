@@ -1,0 +1,18 @@
+{
+  "list": "Life in tích cực",
+  "lastUpdated": "2026-12-26T09:05:55.706Z",
+  "channelCount": 2,
+  "videoCount": 102,
+  "quotaUnitsUsed": 2846,
+  "apiKeysConfigured": 3,
+  "vph": {
+    "minIntervalHours": 6,
+    "windowMaxHours": 24,
+    "fallbackMaxHours": 48,
+    "maxSnapshots": 10
+  },
+  "liveCount": 0,
+  "allKeysExhausted": false,
+  "errors": [],
+  "replyErrors": []
+}

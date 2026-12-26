@@ -9,8 +9,17 @@
       "text": "Mumbai",
       "likeCount": 0,
       "publishedAt": "2026-12-25T07:30:00Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugzv6icrsK7g8v__Efh4AaABAg.AepkWj1FTAfAesOXT7PfWH",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Hello to Mumbai! From a megacity to a small volcanic island, that's quite a change of scene. Thanks for watching.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-26T08:06:51Z"
+        }
+      ]
     },
     {
       "id": "UgxQSCZwYWizbqzPVeF4AaABAg",

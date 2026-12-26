@@ -9,8 +9,17 @@
       "text": "I am Wathcing from  Ethiopia",
       "likeCount": 1,
       "publishedAt": "2026-12-24T12:18:01Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxfFKR3_jcIGRjCGdJ4AaABAg.AenggL-oM_jAesOYENSQtA",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Greetings to Ethiopia! From one ancient culture to another, out in the middle of the Pacific. Thanks for watching.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-26T08:06:57Z"
+        }
+      ]
     },
     {
       "id": "Ugw3tCCUBcTz5nuQrLt4AaABAg",
