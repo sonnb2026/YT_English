@@ -9,8 +9,17 @@
       "text": "Sydney summer",
       "likeCount": 0,
       "publishedAt": "2026-12-26T12:07:53Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxwpwhkXOVzn4lciBh4AaABAg.Aesp6nkAnLAAewn8yh2Uhv",
+          "author": "@ImpossiblePlacesGlobal",
+          "authorImage": "https://yt3.ggpht.com/LwYkFZI2p-IY4wdKBofIBSNEu_selWlAK-xctI5EDkWgRuS-5ckOVcA9KIabO1lo04K8hUXYPw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Greetings from our team to you in beautiful Sydney❤️",
+          "likeCount": 0,
+          "publishedAt": "2026-12-28T01:07:40Z"
+        }
+      ]
     },
     {
       "id": "UgxkP3AtKv8pPyr-j2N4AaABAg",
