@@ -90,10 +90,19 @@
       "author": "@evelynressler-n6j",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kDzgS3kIoleYvdPU64nLO3RH8WLzomwn9O2Az4BcQQ_t6oCDgVjevQJvcSRvGs19JuHw=s48-c-k-c0x00ffffff-no-rj",
       "text": "My family is from Jaslo❤️",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-26T10:19:47Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzdCEK6pAtpCrrMBax4AaABAg.Aesck6BHYeAAexZFWCtTbE",
+          "author": "@HappyTravel99",
+          "authorImage": "https://yt3.ggpht.com/rH-HMyG3JR-HQ6TQOjDQNs3aZs0WBiNDSCCOLfCxy8M-AMloTnsGhSOAS_2KYOKS1U_qEtS6=s48-c-k-c0x00ffffff-no-rj",
+          "text": "How wonderful! ❤️🇵🇱 Jasło must hold a special place in your family's history. It's always lovely to hear how people around the world stay connected to their Polish roots. Are you still living in Poland, or has your family settled somewhere else? And have you ever had the chance to visit Jasło and explore your family's hometown? We'd love to hear your story! 😊",
+          "likeCount": 1,
+          "publishedAt": "2026-12-28T08:16:43Z"
+        }
+      ]
     },
     {
       "id": "UgyFqbFb1_DuQnzbBll4AaABAg",
@@ -138,7 +147,7 @@
       "author": "@bellapl3800",
       "authorImage": "https://yt3.ggpht.com/1SzNFiuY7ohuz_MFstcT4658GL9XrdLPf17erTboTV8P8N55rgpTDnwE4q7yx38nAUiXmtjB=s48-c-k-c0x00ffffff-no-rj",
       "text": "I live in poland and it is truly beautiful. We love Our Country and Our Heritage, Thats why we Care so much about it and it Shows ❤",
-      "likeCount": 1,
+      "likeCount": 2,
       "publishedAt": "2026-12-20T16:14:06Z",
       "replyCount": 1,
       "replies": [
@@ -316,7 +325,7 @@
       "author": "@parch123456",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mHKr5lx0GtO2F0-QeeAUIYjGH3cbUEy8zI0ubHCZp_IA=s48-c-k-c0x00ffffff-no-rj",
       "text": "My ancestors came from Lwow, Krakow, Tarnopol, Kijów, Munich ,and new generations are happy to be Polish in the US, Brazil and many other countries.  We visit Poland very often for family reunion and enjoying the old country.",
-      "likeCount": 6,
+      "likeCount": 7,
       "publishedAt": "2026-11-21T04:53:33Z",
       "replyCount": 1,
       "replies": [
@@ -449,16 +458,7 @@
       "likeCount": 2,
       "publishedAt": "2026-11-09T11:07:20Z",
       "replyCount": 1,
-      "replies": [
-        {
-          "id": "Ugw5mvMRdKVD8ZscczV4AaABAg.AczgpDlxBSFAdTFnxZ7hve",
-          "author": "@HappyTravel99",
-          "authorImage": "https://yt3.ggpht.com/rH-HMyG3JR-HQ6TQOjDQNs3aZs0WBiNDSCCOLfCxy8M-AMloTnsGhSOAS_2KYOKS1U_qEtS6=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Thank you so much! ❤️🇵🇱 Poland truly is a beautiful country with so much to love. We're happy to hear how much you appreciate it! Wishing you a wonderful day and many beautiful experiences ahead! 😊",
-          "likeCount": 1,
-          "publishedAt": "2026-11-21T07:58:57Z"
-        }
-      ]
+      "replies": []
     },
     {
       "id": "UgxD3m23Y4qNrbGx9Jh4AaABAg",
@@ -845,8 +845,16 @@
       "text": "I am sitting here thousands miles from my beloved country watching your film and crying. So many years away. We want to go back for retirement in couple of years.\nThank you so much.❤",
       "likeCount": 33,
       "publishedAt": "2026-10-12T08:10:13Z",
-      "replyCount": 3,
+      "replyCount": 4,
       "replies": [
+        {
+          "id": "UgzhkSu3BmiDnfXTIOZ4AaABAg.AbrHIXcG2yNAez14eSlzNo",
+          "author": "@tymon11111",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nYzfOjd0fv-_mS0Ic8mUucugswJ4900K3poaNKQQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Nie odwlekaj!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-28T21:56:38Z"
+        },
         {
           "id": "UgzhkSu3BmiDnfXTIOZ4AaABAg.AbrHIXcG2yNAdtidvDBmnv",
           "author": "@hrdanigier",
@@ -1475,7 +1483,7 @@
       "author": "@travellives",
       "authorImage": "https://yt3.ggpht.com/dbcwCWOuagZVBTOGYziHTtI5ZTHN-ERCcLqRe8Id8g8o0UhJCYOXKjndOSlBJ3Ie4LO4JLWn6GA=s48-c-k-c0x00ffffff-no-rj",
       "text": "Rebuilding Warsaw's Old Town brick by brick from 18th-century paintings is one of the most inspiring acts of cultural defiance in human history",
-      "likeCount": 75,
+      "likeCount": 76,
       "publishedAt": "2026-10-09T08:04:08Z",
       "replyCount": 3,
       "replies": [
@@ -1520,7 +1528,7 @@
       "author": "@StillwaterDrama899",
       "authorImage": "https://yt3.ggpht.com/tkuwzQdjSl9tC4oBsR4hSda5MAfu-opaH1XfQ1KW_WvkkYxfFEtB35q4EKvILrU_VxHk1Y9ruw=s48-c-k-c0x00ffffff-no-rj",
       "text": "People back home still think Poland looks like a gray Cold War film. Meanwhile, walking around Warsaw or Kraków at 2 AM feels cleaner, safer, and more modern than almost any major city in Western Europe.",
-      "likeCount": 55,
+      "likeCount": 56,
       "publishedAt": "2026-10-09T03:59:49Z",
       "replyCount": 1,
       "replies": [
@@ -1611,7 +1619,7 @@
       "author": "@AmazingDiscoveriesTopUS",
       "authorImage": "https://yt3.ggpht.com/mWQlW84MbnlW7e78Ln_Hiexvd-tTPHfRZFQKud6DoN3cbWfnlpLwnUJCzCh4l80FPm8TX2xC=s48-c-k-c0x00ffffff-no-rj",
       "text": "That final message really stayed with me: people who once lost everything don't hurry past their own lives. Maybe Pland's greatest strength isn't its growing economy, but its ability to hold to the things that truly matter.",
-      "likeCount": 65,
+      "likeCount": 66,
       "publishedAt": "2026-10-09T00:59:55Z",
       "replyCount": 2,
       "replies": [
@@ -1875,7 +1883,7 @@
       "author": "@travelintolifeus",
       "authorImage": "https://yt3.ggpht.com/CtizGHrwfYKaRxW5BABv58hFpGE9tQnFNT-I8TH_fGoI8B4onEPVK_KKSSE0C1hwyF3RGMrGwWs=s48-c-k-c0x00ffffff-no-rj",
       "text": "Living in Poland seems to come with a strong sense of place. Old town squares, family traditions, forests, and modern cities all feel like parts of the same everyday life.",
-      "likeCount": 29,
+      "likeCount": 30,
       "publishedAt": "2026-10-08T10:33:18Z",
       "replyCount": 2,
       "replies": [
