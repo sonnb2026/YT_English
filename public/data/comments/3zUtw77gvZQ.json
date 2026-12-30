@@ -7,10 +7,19 @@
       "author": "@ZoilaZelayaGaray",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lTZVwyL53z1ufwQz_YTWdRmYRyLVaVrAULE3WSlxPJRz3hX231JtcFTPzIK_P_AaT8nA=s48-c-k-c0x00ffffff-no-rj",
       "text": "PERÚ 9.53 pm",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-29T02:54:10Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxbBRYImAWYofy3Gst4AaABAg.AezZ7wT8Lq3Af0mCar1WEe",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "¡Saludos a Perú! Gracias por pasar la noche en Seychelles con nosotros.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-29T23:35:37Z"
+        }
+      ]
     },
     {
       "id": "UgwxzrC-ciFO8G5TAo94AaABAg",
@@ -1619,44 +1628,6 @@
           "text": "Warm greetings to Tanzania, and thanks for joining us on this journey to the Seychelles!",
           "likeCount": 0,
           "publishedAt": "2026-10-03T02:25:45Z"
-        }
-      ]
-    },
-    {
-      "id": "UgxngSJWn_L0xQt0K4F4AaABAg",
-      "author": "@RabbitHole-p7h",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_l-WPruEngifbfolAJ9ooMYouWRIljSLSUdcbFXhpBKLR2w067aQRcH7LDc0zzrTdX9yg=s48-c-k-c0x00ffffff-no-rj",
-      "text": "🇿🇦",
-      "likeCount": 1,
-      "publishedAt": "2026-09-30T17:42:24Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgxngSJWn_L0xQt0K4F4AaABAg.AbOPEoixu23AbPFXbW6b94",
-          "author": "@PlanetVista4K",
-          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Hello to South Africa! 🇿🇦 Thanks for dropping by for our Seychelles film.",
-          "likeCount": 0,
-          "publishedAt": "2026-10-01T01:36:50Z"
-        }
-      ]
-    },
-    {
-      "id": "Ugw7ZiaWK18vm_hrvMx4AaABAg",
-      "author": "@pkr819",
-      "authorImage": "https://yt3.ggpht.com/uVqypBN-xqFk0RdP__wv6UFmcTWPeVkJa_QhtCvV_yaNzwrKFNS4Pi8tsk9Ly5rjLEFK7X8D8w=s48-c-k-c0x00ffffff-no-rj",
-      "text": "From Malaysia",
-      "likeCount": 2,
-      "publishedAt": "2026-09-30T11:14:32Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "Ugw7ZiaWK18vm_hrvMx4AaABAg.AbNhqv5zQXnAbPFYXBHUKw",
-          "author": "@PlanetVista4K",
-          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Hello to Malaysia! Seychelles is a fitting one to watch from there — both are places where many cultures have come together.",
-          "likeCount": 0,
-          "publishedAt": "2026-10-01T01:36:57Z"
         }
       ]
     }

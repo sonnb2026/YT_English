@@ -60,8 +60,17 @@
       "text": "11  pm    usa",
       "likeCount": 0,
       "publishedAt": "2026-12-28T04:06:29Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugxj9V-XkOtDaZ2xiMJ4AaABAg.Aex6bdPb0a4Af0ypHlSUQs",
+          "author": "@ImpossibleTravel38",
+          "authorImage": "https://yt3.ggpht.com/DAOB-FwEO2jUfuqx_mCHsjQUFwPzUZkVFwFt7mFEXNJ1D7Ry9pHPdbKC__xnb4TwC5OTnC5P=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Greeting to USA! 🥰",
+          "likeCount": 0,
+          "publishedAt": "2026-12-30T01:25:54Z"
+        }
+      ]
     },
     {
       "id": "UgzBJGCS_ZR4fQ-OF0p4AaABAg",

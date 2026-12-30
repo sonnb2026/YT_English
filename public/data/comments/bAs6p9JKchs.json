@@ -3,14 +3,42 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgwQni8NZ5iGfMW3axt4AaABAg",
+      "author": "@rlagarinhos",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_m5Onn8Ki01nKVPNYx_sbcAPqhjjyT1FLNNBdgOGFyAhi0=s48-c-k-c0x00ffffff-no-rj",
+      "text": "I am from Manaus, but living in UK =)",
+      "likeCount": 1,
+      "publishedAt": "2026-12-29T12:15:27Z",
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwQni8NZ5iGfMW3axt4AaABAg.Af-ZMs9BnaLAf0mBuXkYnJ",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "From the Amazon to the UK, that's quite a change! We hope the film brought a little of home to you. What do you miss most about Manaus?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-29T23:35:32Z"
+        }
+      ]
+    },
+    {
       "id": "UgxkMklSenbE_xcpJHp4AaABAg",
       "author": "@hundui",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mxa7A1KXlfxrTIeRCKWu_Ad3nrwcBHsEh2xZPpKHw=s48-c-k-c0x00ffffff-no-rj",
       "text": "A man from Lapland watching from The North Pole. Ho ho ho",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-28T16:32:06Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxkMklSenbE_xcpJHp4AaABAg.AeyRwjIdl4TAf0mD1OgtEv",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Ho ho ho! After such a busy season, the warm Amazon must be a well-earned break. Thanks for dropping in on Manaus! 🎅",
+          "likeCount": 0,
+          "publishedAt": "2026-12-29T23:35:41Z"
+        }
+      ]
     },
     {
       "id": "UgySofKqqRM9mDE8oox4AaABAg",
@@ -800,25 +828,6 @@
           "text": "Greetings to India - a beautiful country, thanks a lot for watching our documentary!",
           "likeCount": 0,
           "publishedAt": "2026-10-05T13:45:11Z"
-        }
-      ]
-    },
-    {
-      "id": "Ugw1Q6kaslL_57sjbw54AaABAg",
-      "author": "@ferl5057",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_n2Lcy1BFPybYLYHTFq2G5JyXCkbkiRrXimbMKISFsJXG84=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Anishinaabe from Ontario, Canada",
-      "likeCount": 1,
-      "publishedAt": "2026-09-30T11:35:44Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "Ugw1Q6kaslL_57sjbw54AaABAg.AbNkHHuxUCXAbPFYPiAvLf",
-          "author": "@PlanetVista4K",
-          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
-          "text": "Boozhoo, and welcome! Great to have you watching Manaus from Anishinaabe country in Ontario.",
-          "likeCount": 0,
-          "publishedAt": "2026-10-01T01:36:56Z"
         }
       ]
     }
