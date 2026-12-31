@@ -122,8 +122,17 @@
       "text": "You learn to read the sky when  rain is everything. ☁️👁️",
       "likeCount": 0,
       "publishedAt": "2026-12-13T07:18:53Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugyw2gd_kakMSpx88ZJ4AaABAg.AeLphhhCuj2Af27NLVglA9",
+          "author": "@RemoteEarthJourneys",
+          "authorImage": "https://yt3.ggpht.com/1DNdGGDiQm5l2BEvwcxTKHsCRGNwLCfnWSuzmDoY5wMMRaRgAYmIiJo9r9LNyR60V7CBmX6nhQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "That is a lovely way to put it, Eli. Paying attention to weather can become an everyday skill rather than just checking a forecast. Did you grow up somewhere where rain was especially important?",
+          "likeCount": 0,
+          "publishedAt": "2026-12-30T12:08:34Z"
+        }
+      ]
     },
     {
       "id": "UgyJB_mll6OQZU6guoh4AaABAg",
@@ -142,8 +151,17 @@
       "text": "Background music is way too loud we can't hear a word you sing",
       "likeCount": 0,
       "publishedAt": "2026-12-12T16:14:31Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzdAWKTPzGFju6kl9d4AaABAg.AeKDCzxJf_rAf27JkwDalb",
+          "author": "@RemoteEarthJourneys",
+          "authorImage": "https://yt3.ggpht.com/1DNdGGDiQm5l2BEvwcxTKHsCRGNwLCfnWSuzmDoY5wMMRaRgAYmIiJo9r9LNyR60V7CBmX6nhQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you for pointing that out. Sorry the music made the narration difficult to hear. It’s helpful to know when the balance between music and voice needs improvement.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-30T12:08:05Z"
+        }
+      ]
     }
   ]
 }
