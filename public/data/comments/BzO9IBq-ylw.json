@@ -44,8 +44,17 @@
       "text": "Nice in summer , boring the rest of the year",
       "likeCount": 0,
       "publishedAt": "2026-12-30T20:07:32Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgweqUug99_NtevkD_R4AaABAg.Af2zBPMd73wAf4hLcIg2-g",
+          "author": "@ND_Films_4K",
+          "authorImage": "https://yt3.ggpht.com/t6lmTJKNmvww7DOU26ZYCdpUHqhIc23F-7ODNXFiGhjQ708ESyfRRERX03urma7WAMz_rOcq=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thank you for sharing your opinion! Every season has its own charm, but we understand that Slovenia might feel quieter outside the summer months. 😊",
+          "likeCount": 2,
+          "publishedAt": "2026-12-31T12:10:08Z"
+        }
+      ]
     },
     {
       "id": "UgyCvAFlBYOE-I_fHat4AaABAg",

@@ -19,8 +19,17 @@
       "text": "Thank you for watching our video; Please record your journal entries here. <3",
       "likeCount": 2,
       "publishedAt": "2026-12-30T09:30:45Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxA3XiD-eEVbfU0gkt4AaABAg.Af1qJOWe64PAf5WfW6pdPD",
+          "author": "@melissastfleur8501",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_m39rhdejJpeBbNyCoZUtyqTnYxatlYTxL-I9knmuQq9b0=s48-c-k-c0x00ffffff-no-rj",
+          "text": "This video is very interesting",
+          "likeCount": 0,
+          "publishedAt": "2026-12-31T19:47:22Z"
+        }
+      ]
     }
   ]
 }
