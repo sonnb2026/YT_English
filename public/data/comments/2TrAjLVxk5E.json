@@ -9,8 +9,17 @@
       "text": "Am watching this video from Nigeria.\nI just had corn flakes this morning.",
       "likeCount": 1,
       "publishedAt": "2026-12-31T09:49:39Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugyft9nVBSQSiPZKnXB4AaABAg.Af4SGjbujvUAf6jLEdYcMA",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Corn flakes first, then a snow kingdom! Greetings to Nigeria, and thanks for visiting Lesotho with us.",
+          "likeCount": 0,
+          "publishedAt": "2027-01-01T07:06:02Z"
+        }
+      ]
     },
     {
       "id": "Ugw8DrzXmm710C5CwA94AaABAg",

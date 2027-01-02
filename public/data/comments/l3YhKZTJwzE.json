@@ -9,28 +9,55 @@
       "text": "Los Angeles, CA , raining and 55 F",
       "likeCount": 0,
       "publishedAt": "2027-01-01T02:14:20Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxMHWmvqC5nDWWm05p4AaABAg.Af6CxnweNusAf6jJ3gGoU_",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Rain in Los Angeles, perfect weather for a long film! Thanks for spending it in the Wakhan with us.",
+          "likeCount": 0,
+          "publishedAt": "2027-01-01T07:05:44Z"
+        }
+      ]
     },
     {
       "id": "UgydX9ZJVvGcy2TQ_XF4AaABAg",
       "author": "@monicahaughton491",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mRvU1m207i6oo82iUkauL_qo7JpGda_8HL5PzDTflBOww=s48-c-k-c0x00ffffff-no-rj",
       "text": "NYC",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-30T17:20:46Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgydX9ZJVvGcy2TQ_XF4AaABAg.Af2g5wFehy5Af6jMTqal4b",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Hello, NYC! From one of the busiest cities on Earth to one of its quietest valleys, thanks for making the trip.",
+          "likeCount": 0,
+          "publishedAt": "2027-01-01T07:06:12Z"
+        }
+      ]
     },
     {
       "id": "Ugx2dccqZqap-6bCaF94AaABAg",
       "author": "@АйшаМусабекова-п9ш",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_laW-ZZRKCQIVJy0YABSJUTpjMFnsr_zlqsnL-sjyyHSKs5W3eiV-twuokxawTqGYgNn_g=s48-c-k-c0x00ffffff-no-rj",
       "text": "Қазақстан город Алматы -12",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-12-30T15:37:10Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugx2dccqZqap-6bCaF94AaABAg.Af2VFADvNxLAf6jMlXQm_-",
+          "author": "@PlanetVista4K",
+          "authorImage": "https://yt3.ggpht.com/UP1KuiI-ZYUr_V0QMZqUj3WrxSMAqB70paheckH8ptL_nqqbtqZa5KyGSVhQ0Mc9Ay6bF1Odbw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Алматыға сәлем! Көргеніңізге көп рахмет.",
+          "likeCount": 0,
+          "publishedAt": "2027-01-01T07:06:14Z"
+        }
+      ]
     },
     {
       "id": "Ugyuz10eBvNPvYbqdZd4AaABAg",
